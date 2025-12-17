@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*geral*/
+
+body{
+  background-image: url("img/plano\ de\ fundo.jpg");
+  min-height: 500px;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+h1, h2, h3, p{
+    color: white;
+    margin: 1%;
+    font-style:initial;
+    margin-left: 55px;
+}
+
+.padrão{
+    width: 25%;
+    height: auto;
+    display: block;
+    margin-left: 50px;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 25px;
+}
+
+#capa{
+width: 100%;
+  height: auto;  
+  max-height: 650px;
+  border: 2px solid rgb(255, 255, 255);
+  border-radius: 25px;
+}
+
+/*noite mais densa*/  
+
+#noite{
+  background: rgba(104, 99, 99, 0.3);
+  border: 2px solid rgb(109, 108, 108);
+  border-radius: 25px;
+  margin: 40px;
+} 
+
+#Profecia{
+  background: rgba(73, 73, 73, 0.3);
+  border: 2px solid rgb(255, 255, 255);
+  border-radius: 25px;
+  margin: 40px;
+}
+
+/*o dia mais claro*/
+
+#dia{
+  background: rgba(255, 255, 255, 0.3);
+  border: 2px solid rgb(0, 0, 0);
+  border-radius: 25px;
+  margin: 40px;
+}
+
+/*tropas*/
+.tropas{
+  display: flex;
+  gap: 28px;
+}
+
+.div{
+  text-decoration: none;
+  
+}
+
+#verde{
+    width: 150px;               
+    padding:100px;
+    border-radius: 12px;         
+    color: rgb(81, 255, 0);               
+    background-image: url('img/simbolo\ verde.jpg'); 
+    background-size: cover;     
+    background-position: center; 
+    box-shadow: 0 4px 10px rgb(0, 255, 0);
+}
+
+#amarelo{
+    width: 150px;              
+    padding:100px;
+    border-radius: 12px;         
+    color: rgb(255, 251, 0);               
+    background-image: url('img/simbolo\ amarelo.jpg'); 
+    background-size: cover;     
+    background-position: center; 
+    box-shadow: 0 4px 10px rgb(255, 251, 0);
+}
+
+#azul{
+    width: 150px;             
+    padding:100px;
+    border-radius: 12px;         
+    color: rgb(0, 247, 255);               
+    background-image: url('img/simbolo\ azul.jpg'); 
+    background-size: cover;     
+    background-position: center; 
+    box-shadow: 0 4px 10px rgb(0, 247, 255);
+}
+
+#laranja{
+    width: 150px;              
+    padding:100px;
+    border-radius: 12px;         
+    color:rgb(255, 196, 0);               
+    background-image: url('img/simbolo\ laranja.jpg'); 
+    background-size: cover;     
+    background-position: center; 
+    box-shadow: 0 4px 10px rgb(255, 123, 0);
+}
+
+#indigo{
+    width: 150px;              
+    padding:100px;
+    border-radius: 12px;         
+    color: rgb(195, 0, 255);;               
+    background-image: url('img/simbolo\ indego.jpg'); 
+    background-size: cover;     
+    background-position: center; 
+    box-shadow: 0 4px 10px rgb(195, 0, 255);
+}
+
+#vermelho{
+    width: 150px;              
+    padding:100px;
+    border-radius: 12px;         
+    color:rgb(195, 0, 255);;               
+    background-image: url('img/simbolo\ vermelho.jpg'); 
+    background-size: cover;     
+    background-position: center; 
+    box-shadow: 0 4px 10px rgb(255, 0, 0);;
+}
+
+#rosa{
+    width: 150px;               
+    padding:100px;
+    border-radius: 12px;         
+    color:  rgb(255, 0, 140);               
+    background-image: url('img/simblo\ rosa.jpg'); 
+    background-size: cover;     
+    background-position: center; 
+    box-shadow: 0 4px 10px rgb(255, 0, 140);
+}
+
+#preto{
+    width: 150px;               
+    padding:100px;
+    border-radius: 10px;         
+    color: white;               
+    background-image: url('img/simbolo\ negro.jpg'); 
+    background-size: cover;     
+    background-position: center; 
+    box-shadow: 0 4px 10px rgb(37, 37, 37);
+}
+
+#branco{
+    width: 150px;               
+    padding:100px;
+    border-radius: 12px;         
+    color: white;               
+    background-image: url('img/simbolo\ branco.jpg'); 
+    background-size: cover;     
+    background-position: center; 
+    box-shadow: 0 4px 10px rgb(255, 255, 255);
+}

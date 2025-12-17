@@ -1,0 +1,52 @@
+body{
+  background-image: url("img/azul\ plano.webp");
+  min-height: 500px;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+h1,h2,h3,p{
+    color:white;
+    margin: 1%;
+    margin-left: 55px;
+}
+
+.padrão{
+    width: 15%;
+    height: 250px;
+    display: block;
+    margin-left: 50px;
+    border: 2px solid rgb(0, 85, 255);
+    border-radius: 25px;
+    
+}
+#pt{
+  display: flex;
+  gap: 15px;
+}
+
+#Juramento{
+  background: rgba(0, 85, 255 0.3);
+  border: 2px solid rgb(0, 85, 255);
+  border-radius: 25px;
+  margin: 40px;
+  justify-content: center;
+  align-items: center;
+  white-space: pre-line;
+  width: 300px;
+  padding: 20px;
+}
+
+#voltar{
+  display: block;     
+  text-align: center; 
+  margin: 2%;     
+  font-size: 35px;
+  text-decoration: none;
+  background: linear-gradient(90deg, black,red,orange,yellow,green,blue,purple,pink,white);
+  color: rgb(255, 255, 255);
+  border: 2px solid rgb(255, 255, 255);
+  border-radius: 25px;
+}
